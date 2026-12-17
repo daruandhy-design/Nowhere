@@ -28,7 +28,10 @@
   .footer-brand .brand-logo{width:48px;height:48px}
 }
 
-/* Justify the Indonesian hero introduction on mobile */
-@media (max-width: 640px) {
-  .hero-lead { text-align: justify; }
+/* Strong mobile justification for the hero introduction */
+@media screen and (max-width: 850px) {
+  main .hero .hero-copy > .hero-lead {
+    text-align: justify !important;
+    text-justify: inter-word;
+  }
 }
