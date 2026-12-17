@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-labelledby="title desc">
+<title id="title">Nowhere Outdoor Experience</title><desc id="desc">A six-petal experience flower over a blue and green circle, encircled by the words Nowhere Outdoor Experience.</desc>
+<defs>
+ <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#91d9f1"/><stop offset=".49" stop-color="#91d9f1"/><stop offset=".51" stop-color="#a8d83e"/><stop offset="1" stop-color="#a8d83e"/></linearGradient>
+ <path id="topArc" d="M 74,248 A 176,176 0 0,1 426,248"/>
+ <path id="bottomArc" d="M 55,260 A 195,195 0 0,0 445,260"/>
+</defs>
+<circle cx="250" cy="250" r="164" fill="url(#field)"/>
+<g fill="none" stroke="#183e4c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+ <g transform="translate(250 250)">
+  <path d="M0 0 C-31 -54 -28 -111 0 -143 C28 -111 31 -54 0 0Z"/>
+  <path d="M0 0 C-31 -54 -28 -111 0 -143 C28 -111 31 -54 0 0Z" transform="rotate(60)"/>
+  <path d="M0 0 C-31 -54 -28 -111 0 -143 C28 -111 31 -54 0 0Z" transform="rotate(120)"/>
+  <path d="M0 0 C-31 -54 -28 -111 0 -143 C28 -111 31 -54 0 0Z" transform="rotate(180)"/>
+  <path d="M0 0 C-31 -54 -28 -111 0 -143 C28 -111 31 -54 0 0Z" transform="rotate(240)"/>
+  <path d="M0 0 C-31 -54 -28 -111 0 -143 C28 -111 31 -54 0 0Z" transform="rotate(300)"/>
+  <path d="M0 -22 C-24 -52 -22 -82 0 -98 C22 -82 24 -52 0 -22Z" stroke-width="5"/>
+  <path d="M0 -22 C-24 -52 -22 -82 0 -98 C22 -82 24 -52 0 -22Z" transform="rotate(60)" stroke-width="5"/>
+  <path d="M0 -22 C-24 -52 -22 -82 0 -98 C22 -82 24 -52 0 -22Z" transform="rotate(120)" stroke-width="5"/>
+  <path d="M0 -22 C-24 -52 -22 -82 0 -98 C22 -82 24 -52 0 -22Z" transform="rotate(180)" stroke-width="5"/>
+  <path d="M0 -22 C-24 -52 -22 -82 0 -98 C22 -82 24 -52 0 -22Z" transform="rotate(240)" stroke-width="5"/>
+  <path d="M0 -22 C-24 -52 -22 -82 0 -98 C22 -82 24 -52 0 -22Z" transform="rotate(300)" stroke-width="5"/>
+ </g>
+</g>
+<g fill="#183e4c" font-family="Arial,sans-serif" font-weight="700" letter-spacing="7">
+ <text font-size="31"><textPath href="#topArc" startOffset="50%" text-anchor="middle">NOWHERE</textPath></text>
+ <text font-size="22" letter-spacing="5"><textPath href="#bottomArc" startOffset="50%" text-anchor="middle">OUTDOOR EXPERIENCE</textPath></text>
+</g>
+<g fill="none" stroke="#183e4c" stroke-width="5" stroke-linecap="round"><path d="M72 155 Q48 195 51 226"/><path d="M51 226 l-12 -17 M51 226 l16 -13"/><path d="M428 155 Q452 195 449 226"/><path d="M449 226 l-16 -13 M449 226 l12 -17"/></g>
+</svg>
