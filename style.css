@@ -127,5 +127,5 @@
 /* Slightly lower the NOWHERELAND wordmark relative to the emblem */
 .brand-wordmark,
 .footer-brand .brand-wordmark{
-  transform:translateY(17px);
+  transform:translateY(-13px);
 }
