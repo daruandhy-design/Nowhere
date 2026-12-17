@@ -150,4 +150,5 @@
   object-position:center center;
   margin-top:0;
   margin-bottom:0;
+  transform:translateY(3px);
 }
