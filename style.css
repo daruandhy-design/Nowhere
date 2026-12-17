@@ -105,3 +105,21 @@
     object-position:center center;
   }
 }
+
+/* Larger NOWHERELAND wordmark, preserving the source image ratio */
+.brand-wordmark,
+.footer-brand .brand-wordmark{
+  height:66px;
+  width:auto;
+  max-width:360px;
+  object-fit:contain;
+  object-position:center;
+}
+@media(max-width:640px){
+  .brand-wordmark,
+  .footer-brand .brand-wordmark{
+    height:52px;
+    width:auto;
+    max-width:min(55vw,240px);
+  }
+}
