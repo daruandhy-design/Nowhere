@@ -77,3 +77,31 @@
     max-width:min(44vw,190px);
   }
 }
+
+/* Refine NOWHERELAND wordmark scale and vertical centering */
+.brand{
+  align-items:center;
+}
+.brand-wordmark{
+  height:56px;
+  max-width:310px;
+  width:auto;
+  align-self:center;
+  object-fit:contain;
+  object-position:center center;
+  flex:0 1 auto;
+}
+.footer-brand .brand-wordmark{
+  height:56px;
+  max-width:310px;
+  align-self:center;
+}
+@media(max-width:640px){
+  .brand{align-items:center;gap:10px}
+  .brand-wordmark,
+  .footer-brand .brand-wordmark{
+    height:44px;
+    max-width:min(48vw,220px);
+    object-position:center center;
+  }
+}
