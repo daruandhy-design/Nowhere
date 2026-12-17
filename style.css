@@ -130,3 +130,24 @@
   transform:none;
   align-self:center;
 }
+
+/* Align header and footer wordmarks horizontally beside their emblems */
+.brand,
+.footer-brand{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:flex-start;
+}
+.brand-logo,
+.brand-wordmark{
+  display:block;
+  flex-shrink:0;
+}
+.brand-wordmark,
+.footer-brand .brand-wordmark{
+  align-self:center;
+  object-position:center center;
+  margin-top:0;
+  margin-bottom:0;
+}
