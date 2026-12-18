@@ -55,3 +55,36 @@ if (reduceMotion || !('IntersectionObserver' in window)) {
 
   revealElements.forEach((element) => revealObserver.observe(element));
 }
+
+// NOWHERELAND hero slideshow: gentle crossfade, 4.5 seconds per photo
+const heroPhotos = Array.from(document.querySelectorAll('.hero-art .hero-photo'));
+if (heroPhotos.length > 1) {
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let activePhoto = 0;
+  let slideshowTimer;
+
+  const showNextHeroPhoto = () => {
+    heroPhotos[activePhoto].classList.remove('is-active');
+    heroPhotos[activePhoto].setAttribute('aria-hidden', 'true');
+    activePhoto = (activePhoto + 1) % heroPhotos.length;
+    heroPhotos[activePhoto].classList.add('is-active');
+    heroPhotos[activePhoto].removeAttribute('aria-hidden');
+  };
+
+  const startHeroSlideshow = () => {
+    if (prefersReducedMotion || document.hidden || slideshowTimer) return;
+    slideshowTimer = window.setInterval(showNextHeroPhoto, 4500);
+  };
+
+  const stopHeroSlideshow = () => {
+    window.clearInterval(slideshowTimer);
+    slideshowTimer = undefined;
+  };
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stopHeroSlideshow();
+    else startHeroSlideshow();
+  });
+
+  startHeroSlideshow();
+}
