@@ -351,3 +351,15 @@ body { font-size: 15px; }
   .service-card p { font-size: 10.5px; }
   .program-image { height: 215px; }
 }
+
+/* Bring the NOWHERELAND wordmark closer to the emblem */
+.brand,
+.footer-brand{
+  gap:6px;
+}
+@media(max-width:640px){
+  .brand,
+  .footer-brand{
+    gap:6px;
+  }
+}
