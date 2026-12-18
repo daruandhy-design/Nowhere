@@ -759,3 +759,15 @@ body { font-size: 15px; }
     line-height:1.75;
   }
 }
+
+
+/* Keep the hero description within the headline's visual width */
+.hero-copy .hero-lead{
+  width:100%;
+  max-width:540px;
+}
+@media(max-width:760px){
+  .hero-copy .hero-lead{
+    max-width:100%;
+  }
+}
