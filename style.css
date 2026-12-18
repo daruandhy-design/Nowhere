@@ -771,3 +771,17 @@ body { font-size: 15px; }
     max-width:100%;
   }
 }
+
+
+/* Refined hero lead typography and requested two-line composition */
+.hero-copy .hero-lead{
+  max-width:540px;
+  font-size:13px;
+  line-height:1.8;
+}
+@media(max-width:760px){
+  .hero-copy .hero-lead{
+    font-size:13px;
+    line-height:1.8;
+  }
+}
