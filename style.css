@@ -372,7 +372,7 @@ body { font-size: 15px; }
 .hero-copy > *,
 .hero-art{
   opacity:0;
-  animation:heroFadeIn .85s cubic-bezier(.22,1,.36,1) forwards;
+  animation:heroFadeIn 1.15s cubic-bezier(.22,1,.36,1) forwards;
 }
 .hero-copy > *:nth-child(1){animation-delay:.12s}
 .hero-copy > *:nth-child(2){animation-delay:.24s}
