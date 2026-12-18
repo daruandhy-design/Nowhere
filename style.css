@@ -152,3 +152,9 @@
   margin-bottom:0;
   transform:translateY(3px);
 }
+
+/* Match header content edges to the main section content width */
+.site-header{
+  padding-left:max(6.5%, calc((100% - 1216px) / 2));
+  padding-right:max(6.5%, calc((100% - 1216px) / 2));
+}
