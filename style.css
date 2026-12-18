@@ -508,3 +508,11 @@ body { font-size: 15px; }
 @media(prefers-reduced-motion:reduce){
   .hero-photo-card{transform:none}
 }
+
+
+/* Hero photo 1 — switch from organic arch to a clean square frame */
+.hero-art,
+.hero-photo,
+.hero-art::after{
+  border-radius:4px !important;
+}
