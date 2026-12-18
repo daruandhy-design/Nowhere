@@ -577,3 +577,10 @@ body { font-size: 15px; }
     letter-spacing:-2.7px;
   }
 }
+
+
+/* Justify the main hero headline */
+.hero-copy h1{
+  text-align:justify;
+  text-justify:inter-word;
+}
