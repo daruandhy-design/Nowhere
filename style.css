@@ -410,3 +410,32 @@ body { font-size: 15px; }
     will-change:auto;
   }
 }
+
+
+/* Hero section photo */
+.hero-art{
+  isolation:isolate;
+  background:#dcebe3;
+}
+.hero-photo{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+.hero-art::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:linear-gradient(180deg,rgba(15,42,43,.04) 35%,rgba(15,42,43,.48) 100%);
+}
+.hero-art .art-caption,
+.hero-art .art-sticker{
+  z-index:2;
+}
