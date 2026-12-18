@@ -516,3 +516,38 @@ body { font-size: 15px; }
 .hero-art::after{
   border-radius:4px !important;
 }
+
+
+/* Hero refinement — single photograph and clearer headline hierarchy */
+.hero-copy h1{
+  line-height:1.02;
+  letter-spacing:-4.1px;
+  max-width:560px;
+}
+.hero-copy h1 > span,
+.hero-copy h1 > em{
+  display:block;
+}
+.hero-copy h1 > em{
+  margin-top:2px;
+}
+.hero-art .art-caption{
+  max-width:80%;
+}
+.hero-art .art-caption span{
+  letter-spacing:2.2px;
+  margin-bottom:11px;
+}
+.hero-art .art-caption strong{
+  font-size:clamp(17px,1.7vw,21px);
+  line-height:1.3;
+}
+@media(max-width:760px){
+  .hero-copy h1{
+    letter-spacing:-2.7px;
+    line-height:1.04;
+  }
+  .hero-art .art-caption{
+    max-width:82%;
+  }
+}
