@@ -627,3 +627,31 @@ body { font-size: 15px; }
   .hero-copy h1 > span{font-size:1.04em}
   .hero-copy h1 > em{font-size:1em}
 }
+
+
+/* Precisely align the two hero headline lines */
+.hero-copy h1{
+  width:100%;
+}
+.hero-copy h1 > span,
+.hero-copy h1 > em{
+  display:block;
+  width:100%;
+  white-space:nowrap;
+  text-align:justify;
+  text-align-last:justify;
+}
+.hero-copy h1 > span{
+  font-size:1.08em;
+}
+.hero-copy h1 > em{
+  font-size:1em;
+}
+@media(max-width:760px){
+  .hero-copy h1 > span,
+  .hero-copy h1 > em{
+    white-space:normal;
+    text-align:left;
+    text-align-last:auto;
+  }
+}
