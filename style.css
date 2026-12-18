@@ -153,10 +153,10 @@
   transform:translateY(8px);
 }
 
-/* Match header content edges to the main section content width */
+/* Align header brand edges with the footer brand */
 .site-header{
-  padding-left:max(6.5%, calc((100% - 1216px) / 2));
-  padding-right:max(6.5%, calc((100% - 1216px) / 2));
+  padding-left:6.5%;
+  padding-right:6.5%;
 }
 
 
