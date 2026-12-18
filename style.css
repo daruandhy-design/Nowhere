@@ -614,3 +614,16 @@ body { font-size: 15px; }
     white-space:normal;
   }
 }
+
+
+/* Balance both hero headline lines to a shared visual width */
+.hero-copy h1 > span{
+  font-size:1.08em;
+}
+.hero-copy h1 > em{
+  font-size:1em;
+}
+@media(max-width:760px){
+  .hero-copy h1 > span{font-size:1.04em}
+  .hero-copy h1 > em{font-size:1em}
+}
