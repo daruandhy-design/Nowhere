@@ -19,3 +19,39 @@ if (menuButton && navigation) {
 
 const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
+
+// Nowhere Motion Language: scroll-triggered section reveals
+const revealGroups = [
+  { selector: '#about > .section-kicker, #about .intro-content', stagger: 120 },
+  { selector: '#approach .approach-heading, #approach .cycle-card', stagger: 150 },
+  { selector: '#services .section-heading, #services .service-card', stagger: 90 },
+  { selector: '#programs .section-heading, #programs .program-card', stagger: 110 },
+  { selector: '.belief > *', stagger: 110 },
+  { selector: '#contact .contact-inner > *', stagger: 120 }
+];
+
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const revealElements = [];
+
+revealGroups.forEach(({ selector, stagger }) => {
+  document.querySelectorAll(selector).forEach((element, index) => {
+    element.classList.add('motion-reveal');
+    element.style.setProperty('--reveal-delay', `${index * stagger}ms`);
+    revealElements.push(element);
+  });
+});
+
+if (reduceMotion || !('IntersectionObserver' in window)) {
+  revealElements.forEach((element) => element.classList.add('is-visible'));
+} else {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  revealElements.forEach((element) => revealObserver.observe(element));
+}
