@@ -687,3 +687,25 @@ body { font-size: 15px; }
   }
   .hero-copy h1 > em{transform:none}
 }
+
+/* Match the two hero headline lines by visual width */
+.hero-copy h1 > span{
+  font-size:1.08em;
+  letter-spacing:-2.8px;
+  transform:none;
+}
+.hero-copy h1 > em{
+  font-size:1em;
+  letter-spacing:-2.8px;
+  transform:none;
+}
+@media(max-width:760px){
+  .hero-copy h1 > span{
+    font-size:1.04em;
+    letter-spacing:-2.2px;
+  }
+  .hero-copy h1 > em{
+    font-size:1em;
+    letter-spacing:-2.2px;
+  }
+}
