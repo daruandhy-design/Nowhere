@@ -273,3 +273,81 @@
     max-width: min(55vw, 235px);
   }
 }
+
+
+/* PHASE 3 — Mobile typography and visual hierarchy */
+body { font-size: 15px; }
+.hero-copy .eyebrow,
+.section-kicker { line-height: 1.6; }
+.intro-detail p,
+.approach-heading > p,
+.section-heading > p,
+.belief > p,
+.contact-inner > p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+.service-card p,
+.program-info p {
+  font-size: 11px;
+  line-height: 1.75;
+}
+.service-tag,
+.program-image > span,
+.site-footer > span {
+  line-height: 1.6;
+}
+@media (max-width: 760px) {
+  .section-wrap { width: 88%; }
+  .section-kicker,
+  .eyebrow { font-size: 9px; letter-spacing: 1.7px; }
+  .intro { padding-top: 72px; padding-bottom: 78px; }
+  .big-statement {
+    font-size: clamp(28px, 6.2vw, 36px);
+    line-height: 1.34;
+    letter-spacing: -1.25px;
+  }
+  .intro-detail p,
+  .approach-heading > p,
+  .section-heading > p,
+  .belief > p,
+  .contact-inner > p {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+  .approach-section { padding: 76px 0; }
+  .approach-heading h2,
+  .section-heading h2 {
+    font-size: clamp(38px, 8vw, 48px);
+    line-height: 1.08;
+    letter-spacing: -2.3px;
+  }
+  .cycle-card { max-width: 560px; width: 100%; justify-self: center; }
+  .services { padding-top: 78px; padding-bottom: 82px; }
+  .service-card { min-height: 270px; }
+  .service-card h3 { font-size: clamp(18px, 4vw, 21px); line-height: 1.2; }
+  .service-card p { font-size: 11px; line-height: 1.75; }
+  .programs-section { padding: 76px 0 84px; }
+  .program-info h3 { font-size: 16px; line-height: 1.35; }
+  .program-info p { font-size: 12px; line-height: 1.7; }
+  .belief { padding-top: 82px; padding-bottom: 88px; }
+  .belief blockquote {
+    font-size: clamp(30px, 6.5vw, 38px);
+    line-height: 1.22;
+    letter-spacing: -1.5px;
+  }
+  .contact-inner { padding-top: 76px; padding-bottom: 82px; }
+  .contact-inner h2 {
+    font-size: clamp(42px, 8.5vw, 54px);
+    letter-spacing: -2.5px;
+    line-height: 1.06;
+  }
+  .site-footer > p { font-size: 11px; line-height: 1.7; }
+}
+@media (max-width: 420px) {
+  .section-wrap { width: 86%; }
+  .service-grid { gap: 8px; }
+  .service-card { padding: 17px 13px; min-height: 280px; }
+  .service-card p { font-size: 10.5px; }
+  .program-image { height: 215px; }
+}
