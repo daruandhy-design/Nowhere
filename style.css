@@ -709,3 +709,29 @@ body { font-size: 15px; }
     letter-spacing:-2.2px;
   }
 }
+
+/* Hero slideshow — soft crossfade between the nine experience photos */
+.hero-art{
+  overflow:hidden;
+  isolation:isolate;
+}
+.hero-art .hero-photo{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  object-position:center;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .9s ease-in-out, visibility .9s ease-in-out;
+  will-change:opacity;
+}
+.hero-art .hero-photo.is-active{
+  opacity:1;
+  visibility:visible;
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-art .hero-photo{transition:none}
+}
