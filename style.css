@@ -655,3 +655,35 @@ body { font-size: 15px; }
     text-align-last:auto;
   }
 }
+
+
+/* Restore compact headline sizing and align the two lines without stretching */
+.hero-copy h1{
+  width:auto;
+  max-width:100%;
+}
+.hero-copy h1 > span,
+.hero-copy h1 > em{
+  width:auto;
+  text-align:left;
+  text-align-last:auto;
+  white-space:nowrap;
+}
+.hero-copy h1 > span{
+  font-size:1em;
+  letter-spacing:-2.8px;
+}
+.hero-copy h1 > em{
+  font-size:1em;
+  letter-spacing:-2.8px;
+  transform:scaleX(1.06);
+  transform-origin:left center;
+}
+@media(max-width:760px){
+  .hero-copy h1 > span,
+  .hero-copy h1 > em{
+    white-space:normal;
+    letter-spacing:-2.2px;
+  }
+  .hero-copy h1 > em{transform:none}
+}
