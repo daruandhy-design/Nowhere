@@ -439,3 +439,72 @@ body { font-size: 15px; }
 .hero-art .art-sticker{
   z-index:2;
 }
+
+
+/* NOWHERELAND Hero — layered, natural photography */
+.hero-art{
+  overflow:visible;
+  isolation:isolate;
+  border-radius:48% 48% 4px 4px;
+}
+.hero-photo{
+  border-radius:inherit;
+  overflow:hidden;
+}
+.hero-art::after{
+  border-radius:inherit;
+}
+.hero-photo-card{
+  position:absolute;
+  z-index:3;
+  width:46%;
+  height:42%;
+  right:-7%;
+  bottom:7%;
+  padding:7px;
+  background:#fbfcf8;
+  border-radius:5px;
+  box-shadow:0 18px 42px rgba(23,60,76,.18);
+  transform:rotate(3deg);
+}
+.hero-photo-card img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:2px;
+}
+.hero-art .art-caption{
+  left:28px;
+  bottom:28px;
+  z-index:2;
+  max-width:58%;
+}
+@media(max-width:850px){
+  .hero-photo-card{
+    width:43%;
+    height:38%;
+    right:-3%;
+    bottom:5%;
+  }
+}
+@media(max-width:760px){
+  .hero-art{
+    overflow:visible;
+    margin-bottom:18px;
+  }
+  .hero-photo-card{
+    width:42%;
+    height:36%;
+    right:2%;
+    bottom:-4%;
+    padding:6px;
+  }
+  .hero-art .art-caption{
+    left:20px;
+    bottom:22px;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-photo-card{transform:none}
+}
