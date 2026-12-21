@@ -776,11 +776,11 @@ body { font-size: 15px; }
 }
 
 
-/* Raise every hero slideshow photo to the black alignment guide */
+/* Align the top of every hero slideshow photo with “Journeys of Growth” */
 @media (min-width: 761px) {
   .hero-art {
     position: relative;
-    top: -40px;
+    top: 0;
   }
 }
 
