@@ -875,3 +875,22 @@ body { font-size: 15px; }
     box-shadow: 0 7px 20px rgba(23, 60, 76, 0.08);
   }
 }
+
+
+/* Three-step learning framework */
+.framework-card { padding: 27px 30px 25px; }
+.framework-list { display: grid; gap: 0; margin: 22px 0 20px; }
+.framework-step { display: grid; grid-template-columns: 38px 1fr; gap: 13px; align-items: start; padding: 18px 0; border-bottom: 1px solid #e3ece5; }
+.framework-number { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: #d8eddf; color: #3e8061; font-size: 10px; font-weight: 700; }
+.framework-step h3 { margin: 0 0 5px; font: 600 17px Manrope, sans-serif; letter-spacing: -.4px; color: #244d4b; }
+.framework-step p { margin: 0; color: #71847e; font-size: 11px; line-height: 1.75; }
+.framework-transformation { padding: 17px 18px 15px; background: #eef7f2; border-left: 2px solid #8dbb9b; }
+.framework-transformation > span { display: block; margin-bottom: 7px; color: #8ca098; font-size: 7px; font-weight: 700; letter-spacing: 1.5px; }
+.framework-transformation h3 { margin: 0 0 5px; color: #5c9d7c; font: 500 20px Georgia, serif; }
+.framework-transformation p { margin: 0; color: #71847e; font-size: 11px; line-height: 1.75; }
+@media (max-width: 640px) {
+  .framework-card { padding: 22px 18px 20px; }
+  .framework-step { grid-template-columns: 34px 1fr; gap: 10px; padding: 16px 0; }
+  .framework-step h3 { font-size: 16px; }
+  .framework-step p, .framework-transformation p { font-size: 11px; }
+}
