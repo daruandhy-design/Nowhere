@@ -761,3 +761,8 @@ body { font-size: 15px; }
   object-fit: contain;
   object-position: center;
 }
+
+/* Remove the green backdrop around the uncropped hero photo */
+.hero-art {
+  background: transparent;
+}
