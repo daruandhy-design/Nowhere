@@ -1017,3 +1017,11 @@ body { font-size: 15px; }
     transform: translateX(-8px);
   }
 }
+
+/* Match the philosophy line's left inset on mobile as well. */
+@media (max-width: 760px) {
+  .hero-note {
+    transform: translateX(-8px);
+    width: calc(100% + 8px);
+  }
+}
