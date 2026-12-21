@@ -823,8 +823,8 @@ body { font-size: 15px; }
 }
 
 
-/* Match the exact native ratio of Photo asset_13.jpg (1800 × 1013).
-   Other, narrower photos fill the frame and are cropped vertically only. */
+/* Refine desktop hero photo placement to balance the headline and action links.
+   Keep the Photo asset_13.jpg ratio and the vertical-only crop behavior. */
 .hero-art {
   position: relative;
   top: 0;
@@ -848,6 +848,7 @@ body { font-size: 15px; }
 @media (min-width: 761px) {
   .hero-art {
     align-self: start;
+    top: 25px;
   }
 }
 @media (max-width: 760px) {
