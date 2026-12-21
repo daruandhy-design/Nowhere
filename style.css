@@ -1010,3 +1010,10 @@ body { font-size: 15px; }
     margin-top: 0;
   }
 }
+
+/* Fine-tune desktop philosophy line to sit within the photo's right edge. */
+@media (min-width: 761px) {
+  .hero-note {
+    transform: translateX(-8px);
+  }
+}
