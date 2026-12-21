@@ -859,3 +859,19 @@ body { font-size: 15px; }
     box-shadow: inset 0 0 0 6px #ffffff, 0 8px 22px rgba(23, 60, 76, 0.10);
   }
 }
+
+
+/* Soft Editorial Frame — subtle gallery finish for the hero slideshow.
+   Preserve the established photo ratio, crop, and responsive positioning. */
+.hero-art {
+  border: 5px solid #ffffff;
+  border-radius: 3px;
+  box-shadow: 0 8px 24px rgba(23, 60, 76, 0.09);
+  background: #f1f4ef;
+}
+@media (max-width: 760px) {
+  .hero-art {
+    border-width: 5px;
+    box-shadow: 0 7px 20px rgba(23, 60, 76, 0.08);
+  }
+}
