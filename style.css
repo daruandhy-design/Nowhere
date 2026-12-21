@@ -779,6 +779,7 @@ body { font-size: 15px; }
 /* Raise every hero slideshow photo to the black alignment guide */
 @media (min-width: 761px) {
   .hero-art {
-    transform: translateY(-40px);
+    position: relative;
+    top: -40px;
   }
 }
