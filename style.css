@@ -965,3 +965,37 @@ body { font-size: 15px; }
     align-self: flex-start;
   }
 }
+
+/* Precision alignment: photo top sits around the midpoint of the hero's “H”;
+   philosophy line is right-aligned to the photo on desktop and mobile. */
+@media (min-width: 761px) {
+  .hero-art {
+    top: 25px;
+  }
+  .hero-note {
+    width: 100%;
+    justify-self: end;
+    justify-content: flex-end;
+    text-align: right;
+  }
+}
+@media (max-width: 760px) {
+  .hero-note {
+    width: 100%;
+    align-self: stretch;
+    justify-content: flex-end;
+    text-align: right;
+    gap: 8px;
+    margin-top: -12px;
+    font-size: clamp(7px, 2vw, 9px);
+    letter-spacing: .8px;
+  }
+  .hero-note .note-line {
+    flex: 0 0 24px;
+    width: 24px;
+  }
+  .hero-note > span:last-child {
+    min-width: 0;
+    text-align: right;
+  }
+}
