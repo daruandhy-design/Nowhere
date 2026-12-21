@@ -999,3 +999,14 @@ body { font-size: 15px; }
     text-align: right;
   }
 }
+
+/* Desktop only: reserve clear space below the slideshow for the philosophy line.
+   Keep the photo's 25px visual offset and preserve the mobile layout unchanged. */
+@media (min-width: 761px) {
+  .hero {
+    row-gap: 44px;
+  }
+  .hero-note {
+    margin-top: 0;
+  }
+}
