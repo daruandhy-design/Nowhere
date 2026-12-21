@@ -1022,6 +1022,6 @@ body { font-size: 15px; }
 @media (max-width: 760px) {
   .hero-note {
     transform: translateX(-8px);
-    width: calc(100% + 8px);
+    width: 100%;
   }
 }
