@@ -894,3 +894,48 @@ body { font-size: 15px; }
   .framework-step h3 { font-size: 16px; }
   .framework-step p, .framework-transformation p { font-size: 11px; }
 }
+
+/* Hero composition refinement — remove excess vertical space and align both columns. */
+.hero {
+  min-height: 0;
+  padding-top: 72px;
+  padding-bottom: 82px;
+  align-items: start;
+  column-gap: 34px;
+}
+.hero-copy {
+  align-self: start;
+  padding: 0;
+}
+.hero-copy h1 {
+  margin-top: 0;
+}
+.hero-art {
+  align-self: start;
+  top: 0;
+  width: 100%;
+}
+.hero-bottom {
+  display: none;
+}
+@media (max-width: 760px) {
+  .hero {
+    padding-top: 54px;
+    padding-bottom: 58px;
+    gap: 32px;
+  }
+  .hero-copy,
+  .hero-art {
+    align-self: stretch;
+  }
+  .hero-art {
+    top: 0;
+  }
+}
+@media (max-width: 420px) {
+  .hero {
+    padding-top: 42px;
+    padding-bottom: 48px;
+    gap: 26px;
+  }
+}
