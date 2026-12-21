@@ -823,27 +823,27 @@ body { font-size: 15px; }
 }
 
 
-/* Consistent NOWHERELAND photo frame — identical outer dimensions,
-   a clean white mat, and full-image display with no cropping. */
+/* Match the exact native ratio of Photo asset_13.jpg (1800 × 1013).
+   Other, narrower photos fill the frame and are cropped vertically only. */
 .hero-art {
   position: relative;
   top: 0;
   height: auto;
-  aspect-ratio: 667 / 458;
+  aspect-ratio: 1800 / 1013;
   overflow: hidden;
   box-sizing: border-box;
-  border: 8px solid #ffffff;
+  border: 0;
   border-radius: 3px;
   background: #f1f4ef;
-  box-shadow: 0 10px 28px rgba(23, 60, 76, 0.10);
+  box-shadow: inset 0 0 0 8px #ffffff, 0 10px 28px rgba(23, 60, 76, 0.10);
 }
 .hero-art .hero-photo {
   position: absolute;
-  inset: 8px;
-  width: calc(100% - 16px);
-  height: calc(100% - 16px);
-  object-fit: contain;
-  object-position: center;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
 }
 @media (min-width: 761px) {
   .hero-art {
@@ -854,12 +854,7 @@ body { font-size: 15px; }
   .hero-art {
     top: 0;
     height: auto;
-    aspect-ratio: 667 / 458;
-    border-width: 6px;
-  }
-  .hero-art .hero-photo {
-    inset: 6px;
-    width: calc(100% - 12px);
-    height: calc(100% - 12px);
+    aspect-ratio: 1800 / 1013;
+    box-shadow: inset 0 0 0 6px #ffffff, 0 8px 22px rgba(23, 60, 76, 0.10);
   }
 }
