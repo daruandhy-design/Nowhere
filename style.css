@@ -766,3 +766,11 @@ body { font-size: 15px; }
 .hero-art {
   background: transparent;
 }
+
+
+/* Align the hero slideshow top edge with the first headline line */
+@media (min-width: 761px) {
+  .hero-art {
+    align-self: start;
+  }
+}
