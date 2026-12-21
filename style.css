@@ -761,3 +761,8 @@ body { font-size: 15px; }
   object-fit: contain;
   object-position: center;
 }
+
+/* Remove only the green background behind the hero photo */
+.hero-art {
+  background: transparent;
+}
