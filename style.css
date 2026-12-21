@@ -755,3 +755,9 @@ body { font-size: 15px; }
     max-width: 100%;
   }
 }
+
+/* Show the complete hero photograph without cropping */
+.hero-art .hero-photo {
+  object-fit: contain;
+  object-position: center;
+}
