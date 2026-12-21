@@ -776,11 +776,11 @@ body { font-size: 15px; }
 }
 
 
-/* Align the top of every hero slideshow photo with “Journeys of Growth” */
+/* Place every hero slideshow photo below the “Journeys of Growth” headline */
 @media (min-width: 761px) {
   .hero-art {
     position: relative;
-    top: 0;
+    top: 110px;
   }
 }
 
