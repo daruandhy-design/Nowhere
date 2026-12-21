@@ -823,20 +823,25 @@ body { font-size: 15px; }
 }
 
 
-/* Match the hero slideshow to the screenshot's rectangular photo frame.
-   Every slide shares one frame and remains fully visible without cropping. */
+/* Consistent NOWHERELAND photo frame — identical outer dimensions,
+   a clean white mat, and full-image display with no cropping. */
 .hero-art {
   position: relative;
   top: 0;
   height: auto;
   aspect-ratio: 667 / 458;
   overflow: hidden;
+  box-sizing: border-box;
+  border: 8px solid #ffffff;
+  border-radius: 3px;
+  background: #f1f4ef;
+  box-shadow: 0 10px 28px rgba(23, 60, 76, 0.10);
 }
 .hero-art .hero-photo {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  inset: 8px;
+  width: calc(100% - 16px);
+  height: calc(100% - 16px);
   object-fit: contain;
   object-position: center;
 }
@@ -850,5 +855,11 @@ body { font-size: 15px; }
     top: 0;
     height: auto;
     aspect-ratio: 667 / 458;
+    border-width: 6px;
+  }
+  .hero-art .hero-photo {
+    inset: 6px;
+    width: calc(100% - 12px);
+    height: calc(100% - 12px);
   }
 }
