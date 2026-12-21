@@ -939,3 +939,29 @@ body { font-size: 15px; }
     gap: 26px;
   }
 }
+
+/* Place the hero philosophy directly beneath the slideshow. */
+.hero {
+  grid-template-rows: auto auto;
+  row-gap: 18px;
+}
+.hero-note {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  justify-self: start;
+  margin-top: 0;
+  padding-left: 0;
+}
+@media (max-width: 760px) {
+  .hero {
+    grid-template-rows: auto;
+    row-gap: 32px;
+  }
+  .hero-note {
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: -12px;
+    align-self: flex-start;
+  }
+}
