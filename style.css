@@ -1181,3 +1181,48 @@ body { font-size: 15px; }
     animation: none;
   }
 }
+
+
+/* Client logo cleanup: give every source image a safe inner margin so tight
+   logo crops never visually touch the marquee edges. */
+.client-marquee {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.client-marquee-track {
+  align-items: center;
+  gap: clamp(22px, 3vw, 46px);
+}
+.client-marquee-track img {
+  width: clamp(112px, 11vw, 154px);
+  height: 76px;
+  padding: 10px 14px;
+  box-sizing: border-box;
+  object-fit: contain;
+  object-position: center;
+  overflow: visible;
+  background: #fff;
+  border: 1px solid rgba(23, 60, 76, 0.09);
+  border-radius: 12px;
+  opacity: .94;
+  filter: none;
+}
+.client-marquee-track img:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+@media (max-width: 760px) {
+  .client-marquee {
+    padding-top: 6px;
+    padding-bottom: 8px;
+  }
+  .client-marquee-track {
+    gap: 16px;
+  }
+  .client-marquee-track img {
+    width: 104px;
+    height: 60px;
+    padding: 8px 10px;
+    border-radius: 10px;
+  }
+}
