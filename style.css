@@ -1777,3 +1777,13 @@ body { font-size: 15px; }
   .intro-detail { width: 100%; padding-top: 0; transform: none; }
   .intro-detail p { font-size: 13px; text-align: justify; text-align-last: left; }
 }
+
+
+/* Mobile: justify the first descriptive paragraph, keeping its final line natural. */
+@media (max-width: 760px) {
+  .intro-detail p:first-child {
+    text-align: justify;
+    text-align-last: left;
+    text-justify: inter-word;
+  }
+}
