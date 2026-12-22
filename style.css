@@ -1726,7 +1726,7 @@ body { font-size: 15px; }
     text-align: left;
     white-space: nowrap;
     text-wrap: initial;
-    transform: none;
+    transform: translateY(-8px);
   }
   .big-statement span {
     display: inline;
