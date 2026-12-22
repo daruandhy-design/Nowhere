@@ -1411,3 +1411,25 @@ body { font-size: 15px; }
   border-radius: 14px;
   padding: 8px 12px;
 }
+
+/* Separate the two client-logo streams and give each a distinct cadence. */
+.client-marquee-row + .client-marquee-row {
+  margin-top: 20px;
+}
+.client-marquee-row:not(.client-marquee-row-reverse) .client-marquee-track {
+  animation-duration: 58s;
+}
+.client-marquee-row-reverse .client-marquee-track {
+  animation-duration: 76s;
+}
+@media (max-width: 760px) {
+  .client-marquee-row + .client-marquee-row {
+    margin-top: 14px;
+  }
+  .client-marquee-row:not(.client-marquee-row-reverse) .client-marquee-track {
+    animation-duration: 48s;
+  }
+  .client-marquee-row-reverse .client-marquee-track {
+    animation-duration: 64s;
+  }
+}
