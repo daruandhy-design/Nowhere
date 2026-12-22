@@ -1687,3 +1687,10 @@ body { font-size: 15px; }
   .intro-detail { width: 100%; padding-top: 0; }
   .intro-detail p { font-size: 13px; text-align: justify; text-align-last: left; }
 }
+
+
+/* Fine positioning from the 17:16 reference: headline and copy columns. */
+@media (min-width: 1451px) {
+  .big-statement { transform: translateX(-67px); }
+  .intro-detail { transform: translateX(-40px); }
+}
