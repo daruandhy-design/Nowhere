@@ -1078,3 +1078,106 @@ body { font-size: 15px; }
     align-content: center;
   }
 }
+
+
+/* Animated client & partner marquee inside the hero */
+.hero {
+  row-gap: 44px;
+}
+.client-marquee {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  padding: 4px 0 2px;
+  margin-top: 4px;
+}
+.client-marquee-label {
+  margin: 0 0 15px;
+  color: #82918b;
+  font: 700 9px/1.4 "DM Sans", sans-serif;
+  letter-spacing: 2px;
+  text-align: center;
+}
+.client-marquee-row {
+  width: 100%;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+}
+.client-marquee-row + .client-marquee-row {
+  margin-top: 12px;
+}
+.client-marquee-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  gap: clamp(30px, 4vw, 68px);
+  animation: client-marquee-left 64s linear infinite;
+  will-change: transform;
+}
+.client-marquee-row-reverse .client-marquee-track {
+  animation-name: client-marquee-right;
+  animation-duration: 72s;
+}
+.client-marquee-track img {
+  display: block;
+  flex: 0 0 auto;
+  width: clamp(92px, 10vw, 142px);
+  height: 48px;
+  object-fit: contain;
+  opacity: .82;
+  filter: saturate(.92);
+  transition: opacity .25s ease, transform .25s ease;
+}
+.client-marquee-track img:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+@keyframes client-marquee-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes client-marquee-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+@media (max-width: 760px) {
+  .hero {
+    row-gap: 28px;
+  }
+  .client-marquee {
+    margin-top: 0;
+    padding-bottom: 4px;
+  }
+  .client-marquee-label {
+    margin-bottom: 12px;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+  .client-marquee-row + .client-marquee-row {
+    margin-top: 8px;
+  }
+  .client-marquee-track {
+    gap: 28px;
+    animation-duration: 46s;
+  }
+  .client-marquee-row-reverse .client-marquee-track {
+    animation-duration: 52s;
+  }
+  .client-marquee-track img {
+    width: 88px;
+    height: 34px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .client-marquee-row {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .client-marquee-track,
+  .client-marquee-row-reverse .client-marquee-track {
+    animation: none;
+  }
+}
