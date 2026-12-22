@@ -1385,3 +1385,18 @@ body { font-size: 15px; }
     font-size: 12px;
   }
 }
+
+/* Uploaded client logo assets — balanced display without cropping or filters. */
+.client-marquee-track { align-items:center; gap:clamp(20px,2.4vw,38px); }
+.client-marquee-track .client-logo {
+ display:block; flex:0 0 auto; width:clamp(112px,10vw,154px); height:64px;
+ padding:5px 8px; box-sizing:border-box; object-fit:contain; object-position:center;
+ background:transparent; border:0; border-radius:0; filter:none; opacity:1;
+ -webkit-mask-image:none !important; mask-image:none !important;
+ transition:transform .25s ease, opacity .25s ease;
+}
+.client-marquee-track .client-logo:hover { transform:translateY(-2px); opacity:.88; }
+@media (max-width:760px) {
+ .client-marquee-track { gap:18px; }
+ .client-marquee-track .client-logo { width:104px; height:52px; padding:4px 6px; }
+}
