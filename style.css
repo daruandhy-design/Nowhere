@@ -1400,3 +1400,14 @@ body { font-size: 15px; }
  .client-marquee-track { gap:18px; }
  .client-marquee-track .client-logo { width:104px; height:52px; padding:4px 6px; }
 }
+
+/* Match the client logo rail background to the warm-white hero surface. */
+.client-marquee {
+  background: #fbfbf6;
+}
+.client-marquee-track .client-logo {
+  background: #ffffff;
+  border: 1px solid rgba(35, 58, 54, .07);
+  border-radius: 14px;
+  padding: 8px 12px;
+}
