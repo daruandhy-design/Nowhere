@@ -1800,3 +1800,22 @@ body { font-size: 15px; }
     text-justify: inter-word;
   }
 }
+
+
+/* Mobile fix: remove hard breaks so justify can distribute words across each line. */
+@media screen and (max-width: 760px) {
+  .intro .intro-detail p:first-child br { display: none !important; }
+  .intro .intro-detail p:first-child {
+    display: block !important;
+    width: 100% !important;
+    text-align: justify !important;
+    text-align-last: left !important;
+    text-justify: inter-word !important;
+  }
+  .intro .intro-detail p:nth-child(2) {
+    width: 100% !important;
+    text-align: justify !important;
+    text-align-last: left !important;
+    text-justify: inter-word !important;
+  }
+}
