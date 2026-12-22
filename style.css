@@ -1344,3 +1344,44 @@ body { font-size: 15px; }
     border-radius: 13px;
   }
 }
+
+
+/* Text-only client marquee: clear, legible names instead of cropped logo images. */
+.client-marquee-track {
+  align-items: center;
+  gap: clamp(14px, 2vw, 28px);
+}
+.client-name {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  padding: 0 clamp(16px, 2vw, 28px);
+  color: #315c56;
+  background: rgba(255,255,255,.88);
+  border: 1px solid rgba(49,92,86,.12);
+  border-radius: 14px;
+  font-family: "DM Sans", "Manrope", sans-serif;
+  font-size: clamp(13px, 1.15vw, 16px);
+  font-weight: 650;
+  letter-spacing: .015em;
+  white-space: nowrap;
+  transition: color .25s ease, background .25s ease, transform .25s ease;
+}
+.client-name:hover {
+  color: #173c4c;
+  background: #fff;
+  transform: translateY(-2px);
+}
+@media (max-width: 760px) {
+  .client-marquee-track {
+    gap: 12px;
+  }
+  .client-name {
+    min-height: 46px;
+    padding: 0 15px;
+    border-radius: 11px;
+    font-size: 12px;
+  }
+}
