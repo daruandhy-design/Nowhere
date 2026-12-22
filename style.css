@@ -1312,3 +1312,35 @@ body { font-size: 15px; }
     border-radius: 13px;
   }
 }
+
+
+/* Restore visible client marks using the original PNG assets directly.
+   Keep the clean tile layout, but remove all image masks and grayscale filters. */
+.client-marquee-track img {
+  display: block;
+  width: clamp(138px, 11vw, 174px);
+  height: 84px;
+  padding: 10px 12px;
+  box-sizing: border-box;
+  object-fit: contain;
+  object-position: center;
+  background: #fff;
+  border: 1px solid rgba(35, 58, 54, .07);
+  border-radius: 16px;
+  opacity: 1;
+  filter: none;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+.client-marquee-track img:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+@media (max-width: 760px) {
+  .client-marquee-track img {
+    width: 122px;
+    height: 68px;
+    padding: 8px 9px;
+    border-radius: 13px;
+  }
+}
