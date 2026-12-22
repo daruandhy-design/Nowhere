@@ -1025,3 +1025,56 @@ body { font-size: 15px; }
     width: 100%;
   }
 }
+
+
+/* Full-screen rhythm: each main section occupies one viewport below the sticky header.
+   Use min-height so longer content can grow naturally without being clipped. */
+:root {
+  --nowhere-header-height: 82px;
+}
+.hero,
+.intro,
+.approach-section,
+.services,
+.programs-section,
+.belief,
+.contact-section {
+  min-height: calc(100vh - var(--nowhere-header-height));
+  min-height: calc(100svh - var(--nowhere-header-height));
+}
+.intro,
+.services,
+.belief {
+  align-content: center;
+}
+.approach-section,
+.programs-section,
+.contact-section {
+  display: grid;
+  align-items: center;
+}
+.belief {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+@media (max-width: 760px) {
+  :root {
+    --nowhere-header-height: 70px;
+  }
+  .hero,
+  .intro,
+  .approach-section,
+  .services,
+  .programs-section,
+  .belief,
+  .contact-section {
+    min-height: calc(100vh - var(--nowhere-header-height));
+    min-height: calc(100svh - var(--nowhere-header-height));
+  }
+  .intro,
+  .services,
+  .belief {
+    align-content: center;
+  }
+}
