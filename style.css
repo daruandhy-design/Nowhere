@@ -1264,3 +1264,51 @@ body { font-size: 15px; }
     height: 76px;
   }
 }
+
+
+/* Client logo rail — clean individual crops and a quiet editorial tile treatment. */
+.client-marquee {
+  padding: 8px 0 12px;
+  background: #f7f5ed;
+}
+.client-marquee-track {
+  gap: 16px;
+}
+.client-marquee-track img {
+  width: clamp(138px, 11vw, 174px);
+  height: 84px;
+  padding: 12px 15px;
+  box-sizing: border-box;
+  object-fit: contain;
+  object-position: center;
+  background: rgba(255,255,255,.92);
+  border: 1px solid rgba(35, 58, 54, .07);
+  border-radius: 16px;
+  filter: grayscale(1);
+  opacity: .78;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.client-marquee-track img:hover {
+  filter: grayscale(0);
+  opacity: 1;
+  transform: translateY(-2px);
+}
+.client-marquee-row {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
+}
+@media (max-width: 760px) {
+  .client-marquee {
+    padding: 5px 0 8px;
+  }
+  .client-marquee-track {
+    gap: 12px;
+  }
+  .client-marquee-track img {
+    width: 122px;
+    height: 68px;
+    padding: 9px 11px;
+    border-radius: 13px;
+  }
+}
