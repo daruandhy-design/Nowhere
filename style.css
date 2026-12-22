@@ -1787,3 +1787,16 @@ body { font-size: 15px; }
     text-justify: inter-word;
   }
 }
+
+
+/* Mobile only: let paragraph one wrap naturally like paragraph two. */
+@media (max-width: 760px) {
+  .intro-detail p:first-child br { display: none; }
+  .intro-detail p:first-child,
+  .intro-detail p:nth-child(2) {
+    width: 100%;
+    text-align: justify;
+    text-align-last: left;
+    text-justify: inter-word;
+  }
+}
