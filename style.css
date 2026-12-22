@@ -1226,3 +1226,41 @@ body { font-size: 15px; }
     border-radius: 10px;
   }
 }
+
+
+/* Final logo framing: hide screenshot residue around the extracted marks
+   and enlarge the visible logo area while keeping each mark proportional. */
+.client-marquee-track img {
+  width: clamp(148px, 13vw, 184px);
+  height: 92px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  object-fit: contain;
+  object-position: center;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    transparent 10%,
+    #000 23%,
+    #000 76%,
+    transparent 91%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    transparent 10%,
+    #000 23%,
+    #000 76%,
+    transparent 91%,
+    transparent 100%
+  );
+}
+@media (max-width: 760px) {
+  .client-marquee-track img {
+    width: 132px;
+    height: 76px;
+  }
+}
