@@ -2086,3 +2086,24 @@ body { font-size: 15px; }
     max-width: 100%;
   }
 }
+
+
+/* Keep each authored headline phrase on exactly one line. */
+.approach-intro h2 {
+  width: 100%;
+  max-width: none;
+  font-size: clamp(38px, 4vw, 56px);
+  line-height: 1.12;
+  letter-spacing: -2.2px;
+}
+.approach-intro h2 span {
+  display: block;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .approach-intro h2 {
+    font-size: clamp(29px, 7vw, 40px);
+    line-height: 1.16;
+    letter-spacing: -1.5px;
+  }
+}
