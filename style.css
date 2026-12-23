@@ -2059,3 +2059,30 @@ body { font-size: 15px; }
   .journey-step { transition: transform .25s ease, background .25s ease; }
   .partner-commitment:hover { transform: translateY(-3px); background: #fff; }
 }
+
+
+/* Section 02 refinements — keep the headline anchored consistently across viewports
+   and make the framework read as NOWHERELAND's own working model. */
+@media (min-width: 761px) {
+  .approach-intro {
+    align-self: start;
+  }
+}
+.journey-heading > span {
+  color: #789588;
+  font-size: 8px;
+  letter-spacing: 1.35px;
+}
+.journey-heading p {
+  max-width: 245px;
+  font-size: 13px;
+  line-height: 1.65;
+}
+@media (max-width: 760px) {
+  .approach-intro {
+    align-self: start;
+  }
+  .journey-heading p {
+    max-width: 100%;
+  }
+}
