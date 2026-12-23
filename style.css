@@ -1862,3 +1862,16 @@ body { font-size: 15px; }
     align-content: center;
   }
 }
+
+
+/* Mobile Section 01 — lift the complete composition closer to the vertical center of the opening viewport. */
+@media (max-width: 760px) {
+  .intro {
+    padding-top: 42px !important;
+    padding-bottom: 64px !important;
+    align-content: start;
+  }
+  .intro-photo-wrap {
+    margin-top: 0;
+  }
+}
