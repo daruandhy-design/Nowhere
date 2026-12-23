@@ -1851,3 +1851,14 @@ body { font-size: 15px; }
     object-position: center 56%;
   }
 }
+
+
+/* Desktop Section 01 — vertically center the image, statement and description as one composition. */
+@media (min-width: 1101px) {
+  .intro {
+    min-height: calc(100svh - 95px);
+    padding-top: 54px;
+    padding-bottom: 54px;
+    align-content: center;
+  }
+}
