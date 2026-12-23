@@ -1819,3 +1819,35 @@ body { font-size: 15px; }
     text-justify: inter-word !important;
   }
 }
+
+
+/* Section 01 — River Crossing image replaces the section label as the visual anchor. */
+.intro-photo-wrap {
+  width: 100%;
+  max-width: 280px;
+  align-self: start;
+  overflow: hidden;
+  border-radius: 2px;
+}
+.intro-photo {
+  display: block;
+  width: 100%;
+  height: clamp(340px, 34vw, 490px);
+  object-fit: cover;
+  object-position: center center;
+}
+@media (max-width: 1100px) and (min-width: 761px) {
+  .intro-photo-wrap { max-width: 160px; }
+  .intro-photo { height: clamp(300px, 38vw, 420px); }
+}
+@media (max-width: 760px) {
+  .intro-photo-wrap {
+    width: min(100%, 240px);
+    max-width: 240px;
+    margin-bottom: 2px;
+  }
+  .intro-photo {
+    height: 300px;
+    object-position: center 56%;
+  }
+}
