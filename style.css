@@ -2990,3 +2990,9 @@ body { font-size: 15px; }
   .journey-photo-frame { min-height: 250px; border-radius: 13px; }
   .journey-photo-main { object-position: center center; }
 }
+
+
+/* Section 02 — remove the outline frame around the CTA text. */
+.journey-footer-action .button-outline {
+  border: 0;
+}
