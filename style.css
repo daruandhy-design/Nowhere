@@ -2913,13 +2913,13 @@ body { font-size: 15px; }
   position: relative;
   width: min(820px, 86%);
   margin: 28px auto 0;
-  padding: 22px 25px;
+  padding: 0;
   display: grid;
   grid-template-columns: 1fr;
   gap: 14px;
-  background: #eaf0f2;
-  border: 1px solid rgba(49,92,86,.1);
-  border-radius: 13px;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
 }
 .journey-footer > p { margin: 0; color: #536e70; font-size: 12px; line-height: 1.7; }
 .journey-footer-action { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
@@ -2951,17 +2951,10 @@ body { font-size: 15px; }
   .journey-card-care h3 { font-size: 26px; }
   .journey-card > p { min-height: 0; margin-bottom: 9px; font-size: 10px; }
   .journey-step-list li, .journey-care-list li { padding: 7px 0; }
-  .journey-footer {
-  position: relative;
-  width: min(820px, 86%);
-  margin: 28px auto 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 14px;
-  background: transparent;
-  border: 0;
-  border-radius: 0;
+  .journey-footer { width: calc(100% - 22px); margin-top: 20px; padding: 18px; gap: 12px; }
+  .journey-footer > p { font-size: 10px; }
+  .journey-footer-action { align-items: flex-start; flex-direction: column; }
+  .journey-footer-action > span { font-size: 8px; line-height: 1.5; }
 }
 
 
