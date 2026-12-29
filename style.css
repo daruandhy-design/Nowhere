@@ -2990,3 +2990,146 @@ body { font-size: 15px; }
   .journey-photo-frame { min-height: 250px; border-radius: 13px; }
   .journey-photo-main { object-position: center center; }
 }
+
+
+/* Section 02 — lift the composition and refine typographic hierarchy. */
+.approach-journey-wrap {
+  position: relative;
+  transform: translateY(-12px);
+}
+.approach-journey-header {
+  margin-bottom: 24px;
+}
+.approach-journey-header h2 {
+  font-size: clamp(38px, 4.15vw, 54px);
+  line-height: 1.1;
+  letter-spacing: -1.9px;
+}
+.journey-photo-caption {
+  font-size: 10px;
+  letter-spacing: 1.35px;
+}
+.journey-photo-index {
+  font-size: 9px;
+  letter-spacing: 1.35px;
+}
+.journey-cards {
+  gap: 18px;
+}
+.journey-card {
+  padding: 24px 23px 22px;
+}
+.journey-card-kicker {
+  font-size: 9px;
+  letter-spacing: 1.1px;
+  min-height: 24px;
+}
+.journey-card h3 {
+  font-size: 22px;
+}
+.journey-card > p {
+  font-size: 11.5px;
+  line-height: 1.6;
+  min-height: 46px;
+}
+.journey-step-list li,
+.journey-care-list li {
+  padding: 9px 0;
+}
+.journey-step-list li > b {
+  font-size: 9px;
+}
+.journey-step-list strong,
+.journey-care-list strong {
+  font-size: 11px;
+}
+.journey-step-list small,
+.journey-care-list small {
+  font-size: 10px;
+  line-height: 1.4;
+}
+.journey-card-care h3 {
+  font-size: 31px;
+}
+.journey-care-list li > b {
+  font-size: 23px;
+}
+.journey-footer {
+  margin-top: 23px;
+}
+.journey-footer-action .button {
+  font-size: 12px;
+  padding: 15px 21px;
+}
+
+@media (max-width: 900px) and (min-width: 761px) {
+  .approach-journey-wrap { transform: translateY(-8px); }
+  .journey-card { padding: 19px 16px; }
+  .journey-card h3 { font-size: 19px; }
+  .journey-card > p { font-size: 10.5px; }
+  .journey-step-list strong,
+  .journey-care-list strong { font-size: 10px; }
+  .journey-step-list small,
+  .journey-care-list small { font-size: 9px; }
+}
+
+@media (max-width: 760px) {
+  .approach-journey-wrap {
+    transform: translateY(-7px);
+  }
+  .approach-journey-header {
+    margin-bottom: 19px;
+  }
+  .approach-journey-header h2 {
+    font-size: clamp(32px, 8.2vw, 40px);
+    line-height: 1.1;
+    letter-spacing: -1.35px;
+  }
+  .journey-photo-caption {
+    font-size: 8px;
+    letter-spacing: .9px;
+  }
+  .journey-photo-index {
+    font-size: 8px;
+  }
+  .journey-cards {
+    gap: 10px;
+  }
+  .journey-card {
+    padding: 20px 19px 18px;
+  }
+  .journey-card-kicker {
+    font-size: 8px;
+    letter-spacing: .95px;
+  }
+  .journey-card h3 {
+    font-size: 20px;
+  }
+  .journey-card-care h3 {
+    font-size: 27px;
+  }
+  .journey-card > p {
+    font-size: 11px;
+    line-height: 1.55;
+  }
+  .journey-step-list li,
+  .journey-care-list li {
+    padding: 8px 0;
+  }
+  .journey-step-list strong,
+  .journey-care-list strong {
+    font-size: 11px;
+  }
+  .journey-step-list small,
+  .journey-care-list small {
+    font-size: 10px;
+  }
+  .journey-footer {
+    margin-top: 18px;
+    padding: 0;
+  }
+  .journey-footer-action .button {
+    font-size: 11px;
+    padding: 14px 18px;
+  }
+}
