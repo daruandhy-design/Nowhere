@@ -3136,3 +3136,30 @@ body { font-size: 15px; }
     padding: 14px 18px;
   }
 }
+
+/* Our Approach card — refined typography for the longer descriptions. */
+.journey-card-approach .journey-step-list li {
+  align-items: flex-start;
+  padding: 10px 0;
+}
+.journey-card-approach .journey-step-list li > span {
+  flex: 1;
+  gap: 3px;
+}
+.journey-card-approach .journey-step-list strong {
+  font-size: 12px;
+  line-height: 1.3;
+}
+.journey-card-approach .journey-step-list small {
+  font-size: 10.5px;
+  line-height: 1.45;
+}
+@media (max-width: 900px) and (min-width: 761px) {
+  .journey-card-approach .journey-step-list strong { font-size: 10.5px; }
+  .journey-card-approach .journey-step-list small { font-size: 9px; }
+}
+@media (max-width: 760px) {
+  .journey-card-approach .journey-step-list strong { font-size: 12px; }
+  .journey-card-approach .journey-step-list small { font-size: 10.5px; }
+}
+
