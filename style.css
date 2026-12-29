@@ -2353,3 +2353,171 @@ body { font-size: 15px; }
   .journey-heading p { font-size: 8.5px; }
   .journey-transformation p { font-size: 7.5px; }
 }
+
+
+/* Section 02 — Option A: clean hierarchy with a focused left statement and a calm right rail. */
+.approach-section {
+  min-height: calc(100svh - 78px);
+  padding: clamp(48px, 6vh, 76px) 0;
+  display: flex;
+  align-items: center;
+  background: #edf4ee;
+}
+.approach-layout {
+  width: min(1180px, 88%);
+  display: grid;
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+  gap: clamp(36px, 5vw, 76px);
+  align-items: center;
+}
+.approach-intro { max-width: 500px; }
+.approach-intro h2 {
+  margin: 22px 0 18px;
+  font-size: clamp(39px, 4.2vw, 58px);
+  line-height: 1.06;
+  letter-spacing: -2.5px;
+}
+.approach-positioning { margin: 0 0 12px; font-size: 14px; line-height: 1.55; }
+.approach-description { font-size: 12px; line-height: 1.8; }
+.approach-principle { margin: 18px 0 20px; font-size: 11px; }
+.approach-intro .button { margin-top: 0; }
+.approach-content-stack {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.approach-method { padding: 0 0 20px; }
+.approach-block-label {
+  margin-bottom: 13px;
+  color: #789588;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.partner-commitments {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.partner-commitment {
+  min-height: 0;
+  padding: 0 10px 0 0;
+  display: block;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  border-right: 1px solid rgba(49,92,86,.13);
+}
+.partner-commitment:last-child { border-right: 0; }
+.partner-mark {
+  position: static;
+  display: block;
+  margin-bottom: 9px;
+  color: #4f8d70;
+  font-size: 22px;
+}
+.partner-commitment h3 { margin: 0 0 5px; font-size: 14px; }
+.partner-commitment p { font-size: 10px; line-height: 1.55; }
+.care-values {
+  display: grid;
+  grid-template-columns: minmax(145px, .8fr) minmax(0, 1.5fr);
+  gap: 18px;
+  align-items: center;
+  padding: 18px 0;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid rgba(49,92,86,.18);
+  border-bottom: 1px solid rgba(49,92,86,.18);
+}
+.care-values-intro { max-width: none; }
+.care-kicker { font-size: 8px; line-height: 1.5; }
+.care-values-intro h3 { margin: 5px 0 4px; font-size: 34px; }
+.care-values-intro > p { font-size: 10px; line-height: 1.5; }
+.care-values-list {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-left: 1px solid rgba(49,92,86,.13);
+}
+.care-value {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 9px;
+  border: 0;
+  border-right: 1px solid rgba(49,92,86,.13);
+}
+.care-value:last-child { border-right: 0; }
+.care-letter { margin: 0; font-size: 23px; }
+.care-value h4 { margin: 0; font-size: 10px; line-height: 1.35; }
+.learning-journey {
+  padding: 18px 0 0;
+  display: grid;
+  grid-template-columns: minmax(130px, .9fr) minmax(0, 1.7fr) minmax(110px, .8fr);
+  gap: 14px;
+  align-items: center;
+  background: transparent;
+  border: 0;
+}
+.journey-heading > span,
+.journey-transformation > span { font-size: 8px; letter-spacing: 1.25px; }
+.journey-heading p { margin: 6px 0 0; font-size: 10px; line-height: 1.5; }
+.journey-process { grid-template-columns: 1fr 12px 1fr 12px 1fr; gap: 5px; }
+.journey-step { padding: 0; border: 0; }
+.journey-step h3 { margin: 0; font-size: 12px; }
+.journey-connector { font-size: 13px; }
+.journey-transformation { padding: 3px 0 3px 13px; }
+.journey-transformation h3 { margin: 5px 0 0; font-size: 15px; }
+
+@media (max-width: 1050px) and (min-width: 761px) {
+  .approach-layout { width: 92%; gap: 28px; }
+  .approach-intro h2 { font-size: clamp(34px, 4vw, 45px); letter-spacing: -1.8px; }
+  .partner-commitments { gap: 8px; }
+  .partner-commitment h3 { font-size: 12px; }
+  .partner-commitment p { font-size: 9px; }
+  .care-values { grid-template-columns: 1fr; gap: 10px; }
+  .care-values-list { border-left: 0; }
+  .learning-journey { grid-template-columns: 1fr; gap: 10px; }
+  .journey-transformation { border-left: 0; border-top: 1px solid rgba(49,92,86,.13); padding: 8px 0 0; }
+}
+@media (max-width: 760px) {
+  .approach-section { min-height: auto; padding: 66px 0 58px; display: block; }
+  .approach-layout { width: 88%; grid-template-columns: 1fr; gap: 34px; }
+  .approach-intro h2 {
+    margin: 17px 0 14px;
+    font-size: clamp(34px, 8.3vw, 43px);
+    line-height: 1.08;
+    letter-spacing: -1.7px;
+  }
+  .approach-positioning { font-size: 13px; }
+  .approach-description { font-size: 12px; line-height: 1.75; }
+  .approach-principle { margin: 14px 0 17px; font-size: 10px; }
+  .approach-method { padding-bottom: 18px; }
+  .partner-commitments { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
+  .partner-commitment { padding-right: 10px; }
+  .partner-commitment:nth-child(2) { border-right: 0; }
+  .partner-commitment h3 { font-size: 14px; }
+  .partner-commitment p { font-size: 10px; line-height: 1.55; }
+  .care-values { grid-template-columns: 1fr; gap: 12px; padding: 18px 0; }
+  .care-values-intro { display: grid; grid-template-columns: auto 1fr; column-gap: 12px; align-items: center; }
+  .care-kicker { grid-column: 1 / -1; }
+  .care-values-intro h3 { margin: 3px 0 0; font-size: 31px; }
+  .care-values-intro > p { font-size: 10px; }
+  .care-values-list { grid-template-columns: repeat(2, minmax(0, 1fr)); border: 0; gap: 10px 0; }
+  .care-value { justify-content: flex-start; padding: 3px 8px 3px 0; border-right: 1px solid rgba(49,92,86,.13); }
+  .care-value:nth-child(even) { padding-left: 12px; border-right: 0; }
+  .care-letter { font-size: 22px; }
+  .care-value h4 { font-size: 11px; }
+  .learning-journey { grid-template-columns: 1fr; gap: 12px; padding-top: 17px; }
+  .journey-heading p { max-width: none; font-size: 11px; }
+  .journey-process { grid-template-columns: 1fr 14px 1fr 14px 1fr; }
+  .journey-step h3 { font-size: 11px; }
+  .journey-transformation {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 9px 0 0;
+    border-left: 0;
+    border-top: 1px solid rgba(49,92,86,.13);
+  }
+  .journey-transformation > span { font-size: 7px; }
+  .journey-transformation h3 { margin: 0; font-size: 13px; }
+}
