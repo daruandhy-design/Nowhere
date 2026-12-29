@@ -2327,3 +2327,29 @@ body { font-size: 15px; }
   .journey-transformation h3 { margin: 3px 0 0; font-size: 11px; }
   .journey-transformation p { margin: 0; font-size: 7px; line-height: 1.3; }
 }
+
+
+/* Mobile legibility pass for the compact Section 02 layout. */
+@media (max-width: 760px) {
+  .partner-commitments { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .partner-commitment { min-height: 76px; padding: 8px 10px; }
+  .partner-commitment h3 { margin: 5px 0 3px; font-size: 12px; }
+  .partner-commitment p { font-size: 8px; line-height: 1.35; }
+  .care-values-list { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 5px; }
+  .care-value,
+  .care-value:nth-child(odd),
+  .care-value:nth-child(even) {
+    min-height: 42px;
+    padding: 4px 8px;
+    border: 0;
+  }
+  .care-value:nth-child(odd) { border-right: 1px solid #e3ece5; }
+  .care-letter { display: inline-block; width: 17px; margin: 0 5px 0 0; font-size: 14px; vertical-align: top; }
+  .care-value > div { display: inline-block; width: calc(100% - 25px); vertical-align: top; }
+  .care-value h4 { font-size: 9px; }
+  .care-value p { font-size: 7.5px; line-height: 1.3; }
+  .journey-step h3 { font-size: 10px; }
+  .journey-step p { font-size: 7.5px; line-height: 1.35; }
+  .journey-heading p { font-size: 8.5px; }
+  .journey-transformation p { font-size: 7.5px; }
+}
