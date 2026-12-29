@@ -2956,3 +2956,37 @@ body { font-size: 15px; }
   .journey-footer-action { align-items: flex-start; flex-direction: column; }
   .journey-footer-action > span { font-size: 8px; line-height: 1.5; }
 }
+
+
+/* Section 02 — use the supplied authentic briefing photograph. */
+.journey-photo-frame {
+  position: relative;
+  min-height: clamp(300px, 35vw, 440px);
+  overflow: hidden;
+  border: 1px solid rgba(35,75,76,.12);
+  border-radius: 18px;
+  background: #d9e5e3;
+}
+.journey-photo-main {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 45%;
+}
+.journey-photo-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(16,43,43,.28) 0%, transparent 35%, transparent 68%, rgba(16,43,43,.2) 100%);
+  pointer-events: none;
+}
+.journey-photo-frame .journey-photo-caption,
+.journey-photo-frame .journey-photo-index { z-index: 1; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.4); }
+.journey-photo-frame .journey-photo-dot { background: #d9efdf; }
+@media (max-width: 760px) {
+  .journey-photo-frame { min-height: 250px; border-radius: 13px; }
+  .journey-photo-main { object-position: center center; }
+}
