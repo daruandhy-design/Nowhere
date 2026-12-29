@@ -2924,7 +2924,8 @@ body { font-size: 15px; }
   border-radius: 0;
 }
 .journey-footer > p { margin: 0; color: #536e70; font-size: 12px; line-height: 1.7; }
-.journey-footer-action { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.journey-footer-action { display: flex; align-items: center; justify-content: flex-start; flex-wrap: wrap; gap: 12px; }
+.journey-footer-action .button { margin-left: 0; }
 .journey-footer-action > span { color: #456c60; font-size: 9px; font-weight: 600; }
 .journey-footer-action .button { white-space: nowrap; }
 @media (max-width: 900px) and (min-width: 761px) {
