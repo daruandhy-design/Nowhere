@@ -2911,12 +2911,14 @@ body { font-size: 15px; }
 .journey-care-list li > b { flex: 0 0 25px; color: #4f8d70; font: 500 22px/1 Manrope, sans-serif; }
 .journey-footer {
   position: relative;
-  width: min(820px, 86%);
-  margin: 28px auto 0;
+  grid-column: 3;
+  width: 100%;
+  margin: 0;
   padding: 0;
   display: grid;
   grid-template-columns: 1fr;
   gap: 14px;
+  align-self: start;
   background: transparent;
   border: 0;
   border-radius: 0;
@@ -2951,7 +2953,7 @@ body { font-size: 15px; }
   .journey-card-care h3 { font-size: 26px; }
   .journey-card > p { min-height: 0; margin-bottom: 9px; font-size: 10px; }
   .journey-step-list li, .journey-care-list li { padding: 7px 0; }
-  .journey-footer { width: calc(100% - 22px); margin-top: 20px; padding: 18px; gap: 12px; }
+  .journey-footer { grid-column: 1; width: 100%; margin-top: 8px; padding: 0; gap: 12px; }
   .journey-footer > p { font-size: 10px; }
   .journey-footer-action { align-items: flex-start; flex-direction: column; }
   .journey-footer-action > span { font-size: 8px; line-height: 1.5; }
