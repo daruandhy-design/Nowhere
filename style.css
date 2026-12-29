@@ -2521,3 +2521,168 @@ body { font-size: 15px; }
   .journey-transformation > span { font-size: 7px; }
   .journey-transformation h3 { margin: 0; font-size: 13px; }
 }
+
+
+/* Section 02 — Option B: integrated flow from approach, through values, to learning. */
+.approach-section {
+  min-height: calc(100svh - 78px);
+  padding: clamp(42px, 6vh, 72px) 0;
+  display: flex;
+  align-items: center;
+  background: #edf4ee;
+}
+.approach-flow-layout {
+  width: min(1160px, 90%);
+  margin-inline: auto;
+}
+.approach-flow-header {
+  max-width: 900px;
+  margin: 0 auto clamp(28px, 4vh, 44px);
+  text-align: center;
+}
+.approach-flow-header .section-kicker { margin-bottom: 15px; }
+.approach-flow-header h2 {
+  max-width: 850px;
+  margin: 0 auto 12px;
+  color: #183f4a;
+  font-size: clamp(32px, 3.5vw, 48px);
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+}
+.approach-flow-header > p {
+  margin: 0;
+  color: #4f8d70;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.approach-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 26px minmax(0, 1.08fr) 26px minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+}
+.flow-card {
+  min-width: 0;
+  min-height: 270px;
+  padding: 25px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #f9fbf7;
+  border: 1px solid rgba(49,92,86,.1);
+  border-radius: 18px;
+}
+.flow-card-icon { margin-bottom: 16px; color: #4f8d70; font-size: 25px; line-height: 1; }
+.flow-card-kicker {
+  margin-bottom: 8px;
+  color: #789588;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.35px;
+}
+.flow-card h3 { margin: 0 0 9px; color: #244d4b; font-size: 20px; line-height: 1.2; }
+.flow-card > p { margin: 0 0 17px; color: #71847e; font-size: 11px; line-height: 1.6; }
+.flow-arrow { color: #6d9b83; font-size: 28px; text-align: center; }
+.flow-approach-list {
+  width: 100%;
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 10px;
+}
+.flow-approach-list span {
+  padding-top: 8px;
+  border-top: 1px solid #e3ece5;
+  color: #244d4b;
+  font-size: 11px;
+  font-weight: 600;
+}
+.flow-care {
+  min-height: 300px;
+  padding: 28px 25px 24px;
+  background: #4f8d70;
+  border-color: #4f8d70;
+  color: #fff;
+}
+.flow-care .flow-card-icon,
+.flow-care .flow-card-kicker { color: rgba(255,255,255,.78); }
+.flow-care h3 { color: #fff; font-size: 29px; letter-spacing: .5px; }
+.flow-care > p { color: rgba(255,255,255,.88); }
+.flow-care-list {
+  width: 100%;
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px 12px;
+}
+.flow-care-list span { color: #fff; font-size: 10px; }
+.flow-care-list b { margin-right: 5px; color: #d8eadc; font-size: 13px; }
+.flow-framework-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin-top: auto;
+}
+.flow-framework-list span { color: #376e59; font-size: 10px; font-weight: 600; }
+.flow-framework-list i { color: #91b69f; font-size: 11px; font-style: normal; }
+.flow-transformation {
+  width: 100%;
+  margin-top: 17px;
+  padding-top: 12px;
+  border-top: 1px solid #e3ece5;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.flow-transformation span { color: #8a9c93; font-size: 7px; font-weight: 700; letter-spacing: 1px; }
+.flow-transformation strong { color: #4f8d70; font: 600 15px Manrope, sans-serif; }
+.approach-flow-footer {
+  margin-top: clamp(22px, 3vh, 32px);
+  display: grid;
+  grid-template-columns: 1.4fr auto;
+  gap: 8px 24px;
+  align-items: center;
+}
+.approach-flow-footer p { max-width: 690px; margin: 0; color: #71847e; font-size: 11px; line-height: 1.65; }
+.approach-flow-footer .button { grid-column: 2; grid-row: 1 / span 2; white-space: nowrap; }
+.approach-flow-footer > span { color: #456c60; font-size: 10px; font-weight: 600; }
+
+@media (max-width: 1050px) and (min-width: 761px) {
+  .approach-flow-layout { width: 94%; }
+  .approach-flow-header { margin-bottom: 24px; }
+  .flow-card { min-height: 255px; padding: 20px 16px; }
+  .flow-care { min-height: 275px; }
+  .flow-card h3 { font-size: 17px; }
+  .flow-card > p { font-size: 10px; }
+  .flow-approach-list span, .flow-care-list span { font-size: 9px; }
+  .flow-framework-list span { font-size: 9px; }
+}
+@media (max-width: 760px) {
+  .approach-section { min-height: auto; padding: 66px 0 58px; display: block; }
+  .approach-flow-layout { width: 88%; }
+  .approach-flow-header { margin: 0 auto 25px; text-align: left; }
+  .approach-flow-header .section-kicker { margin-bottom: 11px; }
+  .approach-flow-header h2 { margin: 0 0 10px; font-size: clamp(30px, 8vw, 39px); line-height: 1.08; letter-spacing: -1.4px; }
+  .approach-flow-header > p { font-size: 12px; }
+  .approach-flow { grid-template-columns: 1fr; gap: 0; }
+  .flow-card, .flow-care { min-height: 0; padding: 20px 19px; border-radius: 14px; }
+  .flow-card-icon { margin-bottom: 10px; font-size: 21px; }
+  .flow-card-kicker { margin-bottom: 6px; }
+  .flow-card h3 { margin-bottom: 7px; font-size: 19px; }
+  .flow-card > p { margin-bottom: 13px; font-size: 11px; }
+  .flow-approach-list { gap: 7px 12px; }
+  .flow-approach-list span { padding-top: 6px; font-size: 10px; }
+  .flow-care h3 { font-size: 27px; }
+  .flow-care-list { gap: 8px 12px; }
+  .flow-care-list span { font-size: 10px; }
+  .flow-framework-list { margin-top: 2px; }
+  .flow-framework-list span { font-size: 10px; }
+  .flow-transformation { margin-top: 13px; padding-top: 10px; }
+  .flow-arrow { height: 28px; font-size: 0; line-height: 28px; }
+  .flow-arrow::before { content: "↓"; font-size: 21px; }
+  .approach-flow-footer { margin-top: 22px; grid-template-columns: 1fr; gap: 12px; }
+  .approach-flow-footer p { font-size: 11px; }
+  .approach-flow-footer .button { grid-column: 1; grid-row: auto; justify-self: start; }
+  .approach-flow-footer > span { font-size: 9px; line-height: 1.5; }
+}
